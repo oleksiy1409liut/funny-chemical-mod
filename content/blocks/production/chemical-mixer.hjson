@@ -11,18 +11,18 @@ health: 200
 # The library specific variables
 jsonRecipes: [
     {
-        name: metaglass1
+        name: CuOH2
         input: {
-            items: ["lead/2", "sand/3", "coal/1"]
-            liquids: ["water/0.1"]
-            power: 1.75
+            items: ["CuSO4/2", "NaOH/1"]
+            liquids: []
+            power: 1
         }
         output: {
-            items: ["metaglass/3"]
-            liquids: ["slag/0.025"]
+            items: ["CuOH/1"]
+            liquids: []
             heat: 1
         }
-        craftTime: 130  # = 2.1 seconds
+        craftTime: 120  # = 2.1 seconds
 
         # This recipe will not be locked until the player unlock this research
         unlocked: true
@@ -30,5 +30,5 @@ jsonRecipes: [
 ]
 
 # Back to the default game variables
-requirements: ["copper/45", "lead/25", "graphite/15", "projectc-clay-brick/15", "aluminium/10", "silicon/25"]
+requirements: ["copper/45", "lead/25", "graphite/15", "aluminium/10", "silicon/25"]
 category: "crafting"
