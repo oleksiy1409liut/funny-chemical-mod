@@ -1,0 +1,12 @@
+{
+type: material
+name: CuSO4
+cost: 3.0
+color: 80a9ff
+research: copper
+explosiveness: 0
+flammability: 0
+radioactivity: 0
+charge: 0
+hardness: 0
+}
