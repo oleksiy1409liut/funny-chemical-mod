@@ -2,27 +2,14 @@
 type: MultiCrafter
 
 # You can define any block variable below, as long as it is supported by the game.
-name: "Electric Furnace"
-description: "This furnace was made to be able to produce either silicon or metaglass in a more efficient and faster way."
+name: "Chemical Mixer"
+description: "Mixes chemicals."
 size: 3
 itemCapacity: 20
 health: 200
 
 # The library specific variables
 jsonRecipes: [
-    {
-        name: silicon1
-        input: {
-            items: ["graphite/1", "sand/4"]
-            liquids: ["water/0.15"]
-            power: 0.75
-        }
-        output: {
-            items: ["silicon/3"]
-        }
-        craftTime: 100  # = 1.8 seconds
-        unlocked: true
-    }
     {
         name: metaglass1
         input: {
